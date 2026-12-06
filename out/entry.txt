@@ -1,0 +1,1 @@
+My codebase has 214 tests: 211 mock the code they are supposed to test, and the last 3 exist only to make the coverage badge turn green.
